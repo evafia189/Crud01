@@ -1,0 +1,10 @@
+CREATE DATABASE Crud01;
+
+USE Crud01;
+
+CREATE TABLE produk (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    harga INT(11) NOT NULL,
+    stok INT(11) NOT NULL
+);
